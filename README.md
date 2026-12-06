@@ -141,19 +141,19 @@ macOS compatibility may be reconsidered as a small exploratory idea after the st
 
 ## Screenshots
 
-Here is a look at Tracksmith's interface and editing workspace.
+Explore Tracksmith's Home screen, Audio Editor, Audio Converter and Settings using example audio files. The converter image uses a fictional output path.
 
-### Main interface
-![Tracksmith main interface](images/main-interface.png)
+### Home
+![Tracksmith Home screen](images/home.png)
+
+### Audio Editor
+![Tracksmith Audio Editor with metadata, artwork and waveform](images/audio-editor.png)
+
+### Audio Converter
+![Tracksmith Audio Converter with output settings and batch conversion preview](images/audio-converter.png)
 
 ### Settings
-![Tracksmith settings](images/settings.png)
-
-### Audio workspace
-![Tracksmith audio workspace](images/workspace-editor.png)
-
-### Metadata and artwork editing
-![Tracksmith metadata and artwork editor](images/metadata-artwork.png)
+![Tracksmith General settings with startup page and accent colour options](images/settings.png)
 
 This repository is for:
 - Reporting bugs and unexpected behaviour
