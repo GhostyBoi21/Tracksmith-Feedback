@@ -6,7 +6,7 @@ Welcome to the public feedback hub for **Tracksmith**, a Windows audio toolkit c
 
 [**Visit GitHub Releases to download the latest Tracksmith beta**](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases).
 
-Open the newest release and download the Windows installer from its **Assets** section. The current public beta is **[0.7.1](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases/tag/v0.7.1)**.
+Open the newest release and download the Windows installer from its **Assets** section.
 
 > [!IMPORTANT]
 > **Windows security warning: Tracksmith beta installers are currently unsigned.**
@@ -69,7 +69,7 @@ Audio Editor and Audio Converter support these formats, subject to their individ
 
 For now, use a supported writable local output folder. Broader USB and external-drive compatibility is planned. Tracksmith is a Windows x64 application; macOS is not currently supported.
 
-Tracksmith is free for personal and commercial use under its freeware agreement from 0.7.1, without limiting earlier MIT permissions or third-party licence rights. The agreement is available in Settings → About.
+Tracksmith is free for personal and commercial use under its freeware agreement, without limiting earlier MIT permissions or third-party licence rights. The agreement is available in Settings → About.
 
 Tracksmith uses a local LGPL-licensed FFmpeg build for audio processing. Third-party notices, corresponding FFmpeg source and build instructions are available with applicable releases and through the application's About section.
 
@@ -79,10 +79,10 @@ The ideas below are **plans, not promises or released features**. Priorities and
 
 ### 0.7.x — Installation, first-launch setup and file management (in development)
 
-The core milestone is already available in 0.7.0 and 0.7.1: traditional Windows installation, one-time setup, automatic language suggestion, persistent output folders and configurable default save behaviour. The eight-language 0.6.x milestone is complete.
+The core installation, setup and file-management features are available, with further refinements planned.
 
 - Continue improving save safety, installer reliability and file-management workflows.
-- Planned for 0.7.2: respect the default save action when closing with unsaved changes, improve unavailable output-folder recovery, and refine save preferences and focus indicators.
+- Refine close-time saving, unavailable output-folder recovery and save preference controls.
 - Continue beta testing and localisation corrections before moving to 0.8.x.
 
 ### 0.8.x — Quality of life and productivity
