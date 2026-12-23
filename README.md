@@ -6,7 +6,7 @@ Welcome to the public feedback hub for **Tracksmith**, a Windows audio toolkit c
 
 [**Visit GitHub Releases to download the latest Tracksmith beta**](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases).
 
-Open the newest release and download the Windows installer from its **Assets** section.
+Open the newest release and download the Windows installer from its **Assets** section. The current public beta is **[0.7.1](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases/tag/v0.7.1)**.
 
 > [!IMPORTANT]
 > **Windows security warning: Tracksmith beta installers are currently unsigned.**
@@ -34,28 +34,31 @@ Audio processing takes place locally on your computer. You can switch between th
 - **Edit music metadata:** update titles, artists, albums, genres, years, track and disc numbers, album artists, composers, comments, BPM and lyrics, plus extended fields such as record label, publisher, copyright and ISRC.
 - **Edit multiple values:** add, edit and remove multiple artists, genres, album artists and composers using editable chips where the file format supports them.
 - **Manage artwork:** import JPG, JPEG, PNG or WEBP images, crop artwork, manage multiple embedded images, reorder them and choose a primary cover. Image types and descriptions are available where supported.
-- **Preview and trim audio:** listen to tracks, view waveforms, zoom and pan the timeline, and select the start and end points you want to keep. The artwork panel stays in view while you scroll through metadata. Trimming methods depend on the audio format.
+- **Preview and trim audio:** listen to tracks, view waveforms, zoom and pan the timeline, and select the start and end points you want to keep. Invalid trim ranges are rejected and Save Review shows how much audio will be removed. The artwork panel stays in view while you scroll through metadata. Trimming methods depend on the audio format.
 - **Work with multiple tracks:** import files or folders (including optional subfolders), use drag-and-drop, copy metadata and artwork between tracks, and save changes individually or in batches.
 - **Bulk Edit and Clean Up:** apply metadata changes across selected tracks, remove extra spaces, fix capitalisation conservatively and clean invalid filename characters from one dialog.
 - **Rename files from metadata:** create reusable filename templates, review proposed names and safely rename tracks without overwriting existing files.
 - **Organise your editing session:** use sorting, filters and Tracksmith Quick Fix to find incomplete metadata and tracks with save errors.
-- **Keep control of edits:** use per-track Undo and Redo, review changes before saving, and use Save As to create a separate copy without changing the original if you choose.
+- **Keep control of edits:** use per-track Undo and Redo, review changes before saving, and choose between Save As (the recommended default, including bulk copies) and Save to update originals. Review overwrite warnings and switch methods for an individual operation.
 
 ### Audio Converter
 
 - **Convert audio locally:** convert between the seven supported formats, including AAC and Apple Lossless (ALAC) in M4A.
 - **Choose output quality:** use Recommended, Highest quality, Small file size or Custom settings; adjust bitrate, sample rate, channels, bit depth and compression where supported.
-- **Convert in batches:** select individual files or the whole queue, review output filenames and settings, follow progress, cancel individual conversions or the batch, and retry unsuccessful files.
+- **Convert in batches:** select individual files or the whole queue (up to 1,000 targeted files per batch, even in larger queues), review output filenames and settings, see blocked-file reasons, follow progress, cancel individual conversions or the batch, and retry unsuccessful files.
 - **Preserve metadata and artwork:** independently control standard metadata, additional metadata and embedded artwork preservation. Review format-specific limitations before starting.
-- **Choose the destination:** save converted files beside their sources or select a custom output folder for the current session.
+- **Choose the destination:** save converted files beside their sources or use a persistent custom output folder, with per-operation overrides.
 - **Protect existing files:** converted outputs are validated before publication, existing files are not overwritten, and original audio is left untouched.
 
 ### Connected workspaces and application features
 
-- **Move tracks between workspaces:** use Move to Converter and Move to Editor to transfer sessions, or open successful conversion outputs in Audio Editor without clearing the converter queue.
+- **Move tracks between workspaces:** move selected tracks or entire sessions between Audio Editor and Audio Converter, or open successful conversion outputs in Audio Editor without clearing the converter queue.
 - **Work safely across both workspaces:** Tracksmith coordinates conflicting file operations, keeps pending edits protected and warns when conversion uses the last saved version of an edited file.
 - **Manage your queues:** select, remove and deselect multiple entries without deleting the actual audio files.
 - **Customise Tracksmith:** choose an accent colour, startup page and Quick Fix preferences.
+- **Eight interface languages:** English, Polish, Spanish, European Portuguese, French, German, Italian and Dutch, with immediate switching and remembered preferences. Translations are AI-assisted and may contain mistakes.
+- **Windows installation and first-time setup:** choose an installation directory and shortcuts; new profiles receive a four-step setup with Windows language detection, appearance and file-management preferences. Updates and reinstalls with retained settings preserve those choices.
+- **File Management:** configure separate default output folders for Editor Save As and Converter, and choose Save As or Save as the primary action (Ctrl+S); Ctrl+Shift+S uses the alternative. Review single and bulk saves before overwriting originals.
 - **Stay up to date:** check automatically or manually in Settings → Updates, review release notes and choose whether to download and install a newer version.
 
 ## Supported audio formats
@@ -66,35 +69,21 @@ Audio Editor and Audio Converter support these formats, subject to their individ
 
 For now, use a supported writable local output folder. Broader USB and external-drive compatibility is planned. Tracksmith is a Windows x64 application; macOS is not currently supported.
 
+Tracksmith is free for personal and commercial use under its freeware agreement from 0.7.1, without limiting earlier MIT permissions or third-party licence rights. The agreement is available in Settings → About.
+
 Tracksmith uses a local LGPL-licensed FFmpeg build for audio processing. Third-party notices, corresponding FFmpeg source and build instructions are available with applicable releases and through the application's About section.
 
 ## Planned roadmap
 
 The ideas below are **plans, not promises or released features**. Priorities and version targets may change as development progresses. A feature appearing here does not guarantee it will ship in that version.
 
-### 0.6.x — Languages and localisation (in development)
+### 0.7.x — Installation, first-launch setup and file management (in development)
 
-- Add a language selector in Settings and remember the selected language between launches.
-- Translate menus, buttons, settings, Quick Fix, tooltips and application messages.
-- English remains the default until automatic language detection is introduced in the first-launch setup.
+The core milestone is already available in 0.7.0 and 0.7.1: traditional Windows installation, one-time setup, automatic language suggestion, persistent output folders and configurable default save behaviour. The eight-language 0.6.x milestone is complete.
 
-Proposed development sequence:
-
-| Version | Planned languages and work |
-| --- | --- |
-| 0.6.0 | Localisation foundation, English and Polish |
-| 0.6.1 | Spanish and Portuguese |
-| 0.6.2 | French and German |
-| 0.6.3 | Italian and Dutch |
-| 0.6.4 | Translation corrections, layout polish and final verification |
-
-### 0.7.x — First-launch setup and default output folder
-
-- Add a one-time guided setup for new users.
-- Detect the Windows display language during setup, suggest the matching Tracksmith language and fall back to English if unsupported.
-- Let users confirm or change the suggested language and choose basic preferences.
-- Add a default output folder in Settings for Audio Editor's Save As and Audio Converter's outputs. Users can override it or use the source folder instead.
-- Remember preferences between launches and preserve normal Save behaviour.
+- Continue improving save safety, installer reliability and file-management workflows.
+- Planned for 0.7.2: respect the default save action when closing with unsaved changes, improve unavailable output-folder recovery, and refine save preferences and focus indicators.
+- Continue beta testing and localisation corrections before moving to 0.8.x.
 
 ### 0.8.x — Quality of life and productivity
 
@@ -141,7 +130,7 @@ macOS compatibility may be reconsidered as a small exploratory idea after the st
 
 ## Screenshots
 
-Explore Tracksmith's Home screen, Audio Editor, Audio Converter and Settings using example audio files. The converter image uses a fictional output path.
+Explore Tracksmith's Home screen, Audio Editor, Audio Converter and Settings using example audio files. These screenshots are from an earlier beta; the current interface includes newer File Management and localisation features. The converter image uses a fictional output path.
 
 ### Home
 ![Tracksmith Home screen](images/home.png)
