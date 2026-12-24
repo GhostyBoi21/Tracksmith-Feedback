@@ -1,8 +1,14 @@
 # Tracksmith Feedback
 
-Welcome to the public feedback hub for **Tracksmith**, a Windows audio toolkit currently in beta development.
+**Free Windows audio editor, metadata manager and batch audio converter.** Edit music tags and album artwork, trim audio, rename tracks and convert MP3, WAV, FLAC and more — locally on your PC, without an account.
+
+[![Latest beta](https://img.shields.io/github/v/release/GhostyBoi21/Tracksmith-Feedback?include_prereleases&label=Latest%20beta)](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases) [![Total downloads](https://img.shields.io/github/downloads/GhostyBoi21/Tracksmith-Feedback/total?label=Downloads)](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases) [![GitHub stars](https://img.shields.io/github/stars/GhostyBoi21/Tracksmith-Feedback?style=flat)](https://github.com/GhostyBoi21/Tracksmith-Feedback/stargazers) ![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4) ![Freeware](https://img.shields.io/badge/License-Freeware-2ea44f)
+
+Welcome to the public feedback and download hub for **Tracksmith**, currently in beta development.
 
 ## Download Tracksmith
+
+[![Download Tracksmith](https://img.shields.io/badge/Download-Tracksmith-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases)
 
 [**Visit GitHub Releases to download the latest Tracksmith beta**](https://github.com/GhostyBoi21/Tracksmith-Feedback/releases).
 
@@ -150,6 +156,10 @@ This repository is for:
 - Sharing general feedback about usability and the beta experience
 
 **This repository is separate from the private Tracksmith source-code repository.** Tracksmith's application source code is not published here; corresponding third-party source materials are provided with applicable releases.
+
+## Support Tracksmith
+
+Enjoy using Tracksmith? Give this repository a ⭐ to help others discover it. You can also [report bugs or suggest features](https://github.com/GhostyBoi21/Tracksmith-Feedback/issues/new/choose), share the project with friends, or help test new beta releases. Feedback is welcome — no contribution or payment is required to use the app.
 
 ## Before submitting
 
