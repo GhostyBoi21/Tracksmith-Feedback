@@ -65,6 +65,8 @@ Audio processing takes place locally on your computer. You can switch between th
 - **Eight interface languages:** English, Polish, Spanish, European Portuguese, French, German, Italian and Dutch, with immediate switching and remembered preferences. Translations are AI-assisted and may contain mistakes.
 - **Windows installation and first-time setup:** choose an installation directory and shortcuts; new profiles receive a four-step setup with Windows language detection, appearance and file-management preferences. Updates and reinstalls with retained settings preserve those choices.
 - **File Management:** configure separate default output folders for Editor Save As and Converter, and choose Save As or Save as the primary action (Ctrl+S); Ctrl+Shift+S uses the alternative. Review single and bulk saves before overwriting originals.
+- **Diagnostics and file safety:** preview and export privacy-conscious diagnostic reports, review estimated storage requirements and available space, and open output folders after successful saves or conversions.
+- **Installation recovery:** recognised Tracksmith installations can be repaired after confirmation, preserving valid settings and unrelated files. Startup is protected while updates are applied.
 - **Stay up to date:** check automatically or manually in Settings → Updates, review release notes and choose whether to download and install a newer version.
 
 ## Supported audio formats
@@ -83,15 +85,7 @@ Tracksmith uses a local LGPL-licensed FFmpeg build for audio processing. Third-p
 
 The ideas below are **plans, not promises or released features**. Priorities and version targets may change as development progresses. A feature appearing here does not guarantee it will ship in that version.
 
-### 0.7.x — Installation, first-launch setup and file management (in development)
-
-The core installation, setup and file-management features are available, with further refinements planned.
-
-- Continue improving save safety, installer reliability and file-management workflows.
-- Refine close-time saving, unavailable output-folder recovery and save preference controls.
-- Continue beta testing and localisation corrections before moving to 0.8.x.
-
-### 0.8.x — Quality of life and productivity
+### 0.8.x — Quality of life and productivity (in development)
 
 - Restore previous editing sessions and conversion queues, with recovery for pending edits after unexpected shutdowns.
 - Remember converter preferences and allow users to save custom conversion presets.
@@ -108,6 +102,7 @@ The core installation, setup and file-management features are available, with fu
 - Audit file safety, recovery, installation, updates, rollback and uninstallation.
 - Review third-party licences and investigate Windows code signing.
 - Address remaining beta bugs before the stable release.
+- Redesign the Updates screen, Audio Converter menu and filename template management interface.
 
 ### 1.0.0 — First stable Windows public release
 
