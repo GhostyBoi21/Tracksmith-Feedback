@@ -67,6 +67,11 @@ Audio processing takes place locally on your computer. You can switch between th
 - **File Management:** configure separate default output folders for Editor Save As and Converter, and choose Save As or Save as the primary action (Ctrl+S); Ctrl+Shift+S uses the alternative. Review single and bulk saves before overwriting originals.
 - **Diagnostics and file safety:** preview and export privacy-conscious diagnostic reports, review estimated storage requirements and available space, and open output folders after successful saves or conversions.
 - **Installation recovery:** recognised Tracksmith installations can be repaired after confirmation, preserving valid settings and unrelated files. Startup is protected while updates are applied.
+- **Session restoration and crash recovery:** restore editing sessions and conversion queues, recover pending edits after unexpected shutdowns and remember converter settings.
+- **Explorer and recent history:** open supported audio files from Windows Explorer and reuse recent files, folders and output destinations, with configurable local history.
+- **Custom keyboard shortcuts:** search, customise, enable or disable shortcuts and restore defaults.
+- **Playback controls:** adjust preview speed and volume, mute and repeat tracks or trim selections without changing saved audio.
+- **Update progress:** view installation progress and recovery information when updating from a supported version.
 - **Stay up to date:** check automatically or manually in Settings → Updates, review release notes and choose whether to download and install a newer version.
 
 ## Supported audio formats
@@ -75,7 +80,7 @@ Tracksmith currently supports **MP3, WAV, FLAC, M4A (AAC and ALAC), AAC (ADTS), 
 
 Audio Editor and Audio Converter support these formats, subject to their individual codec, metadata, artwork and audio-property limitations. Tracksmith explains incompatible settings and may refuse an operation that cannot be validated safely. Converting a lossy file to a lossless format cannot restore quality that was already lost.
 
-For now, use a supported writable local output folder. Broader USB and external-drive compatibility is planned. Tracksmith is a Windows x64 application; macOS is not currently supported.
+Supported writable NTFS, FAT32 and exFAT drives include USB sticks and external drives, subject to filesystem limits. Network audio can be opened and previewed, with Save As available for local copies. Tracksmith is a Windows x64 application; macOS is not currently supported.
 
 Tracksmith is free for personal and commercial use under its freeware agreement, without limiting earlier MIT permissions or third-party licence rights. The agreement is available in Settings → About.
 
@@ -85,24 +90,14 @@ Tracksmith uses a local LGPL-licensed FFmpeg build for audio processing. Third-p
 
 The ideas below are **plans, not promises or released features**. Priorities and version targets may change as development progresses. A feature appearing here does not guarantee it will ship in that version.
 
-### 0.8.x — Quality of life and productivity (in development)
+### 0.9.x — Redesign, optimisation and stable release preparation (in development)
 
-- Restore previous editing sessions and conversion queues, with recovery for pending edits after unexpected shutdowns.
-- Remember converter preferences and allow users to save custom conversion presets.
-- Improve USB and external-drive compatibility, including NTFS, FAT32 and exFAT.
-- Add Windows File Explorer integration and quick access to recent files and folders.
-- Expand keyboard shortcuts and provide an in-app Patch Notes page.
-- Explore playback speed, volume and repeat controls.
-
-### 0.9.x — Release candidate and stable release preparation
-
-- Optimise performance and resource usage for large audio collections.
-- Improve accessibility and keyboard navigation.
-- Test supported Windows versions, hardware configurations and display scaling.
-- Audit file safety, recovery, installation, updates, rollback and uninstallation.
-- Review third-party licences and investigate Windows code signing.
-- Address remaining beta bugs before the stable release.
-- Redesign the Updates screen, Audio Converter menu and filename template management interface.
+- **0.9.0 — Audio Converter redesign (in development):** simplify conversion settings, improve the queue layout and introduce reusable custom conversion presets.
+- **0.9.1 — Updates redesign:** improve update status, release notes history and recovery presentation.
+- **0.9.2 — Filename Templates redesign:** improve template management, editing and live previews.
+- **0.9.3 — Performance optimisation:** improve startup speed, resource usage and handling of large audio collections.
+- **0.9.4 — Accessibility and polish:** improve keyboard navigation, accessibility, translations, responsive layouts and display scaling.
+- **0.9.5 — Production readiness:** test supported Windows configurations, audit file safety, recovery, installation, updates, rollback and uninstallation, review third-party licences, investigate code signing and address remaining beta bugs.
 
 ### 1.0.0 — First stable Windows public release
 
